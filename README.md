@@ -1,4 +1,4 @@
-# OtukFinans
+# Telegram Finans Takip Botu
 
 Telegram uzerinden gelir, gider ve abonelik takibi yapip verileri Google Sheets'e yazan JavaScript tabanli finans botu.
 
